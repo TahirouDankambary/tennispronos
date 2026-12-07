@@ -1,92 +1,83 @@
 [
   {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYugVwUqWf0G_2CtzygngKoW4AlxAxLSWAGv9E9T_nUg&s",
-    "name1": "EWE Oldenburg",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsyqaXKSg0YURVqf5ZrnAPYqE7oKuYXkN4b3QTc5ndxg&s",
-    "name2": "Gladiators Trier",
-    "champ": "Basket-ball. Championnat d'Allemagne",
-    "heure": "14H00",
-    "date": "06/12/2026",
-    "pro": "V1 ET TM (170.5)- NON"
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmjqWyb_tLXmeSqnay1Q6CpOyi0nV6O45_b11FoQFtIg&s=10",
+    "name1": "Ratiopharm Ulm",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeKN1Q2ITI4grio_XOhjAY7DLeTcZd8049wvT3cnYptQ&s=10",
+    "name2": "Bamberg",
+    "champ": "Basket-ball. Russie. Première Ligue. Femmes",
+    "heure": "19H00",
+    "date": "07/12/2026",
+    "pro": "V1 ET TP (172.5)- NON"
   },
   {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0S7iD7CFGzDxLByY45VKyzW52y84yWfxqgJ_NBZOqVQ&s=10",
-    "name1": "Syntainics MBC",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSErWYDwk1ds_gBVDIcW4KawXqg-mTaW6VzGO4L-FN75g&s",
-    "name2": "Alba Berlin",
-    "champ": "Basket-ball. Championnat d'Allemagne",
-    "heure": "14H00",
-    "date": "06/12/2026",
-    "pro": "V1 ET TP (167.5)- NON"
-  },
-  {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb8bCnffZFuS03OTx71NIAZi-RWRkm4-YXOqY_3XJfZA&s=10",
-    "name1": "Phoenix Hagen",
-    "photo2": "https://upload.wikimedia.org/wikipedia/en/9/90/Science_City_Jena.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
-    "name2": "Science City Jena",
-    "champ": "Basket-ball. Championnat d'Allemagne",
-    "heure": "14H00",
-    "date": "06/11/2026",
-    "pro": "Total: (+169.5)"
-  },
-  {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB6d6wipkiByxN7DmOiT-NNhmBWl7xL3ad3mJ7Q5KhEg&s=10",
-    "name1": "Rockets de Houston",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiunusDxLXLY3SUiTc4TjZJoE_IErEFaCfgMLNlLH0kg&s",
-    "name2": "Suns de Phoenix",
-    "champ": "Basket-ball. NBA",
-    "heure": "20H30",
-    "date": "06/12/2026",
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5q-Szm0QEBmodDnzUkemyZQrdnjFRfA02gieTGqlxng&s=10",
+    "name1": "Dynamo Moscou (Femmes)",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRytzQEcMpHrrP96-jSB7Zw4IdTDms9BAmjCxAm9pRh4Q&s",
+    "name2": "Dynamo Novossibirk (Femmes)",
+    "champ": "Basket-ball. Russie. Première Ligue. Femmes",
+    "heure": "13H00",
+    "date": "07/12/2026",
     "pro": "Equipe gagne: V1"
   },
   {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR53rhUuLWPPqlsgv-8zLPLWrE9_Mizx7MVciNfJvHSbA&s=10",
-    "name1": "Jazz de l'Utah",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQis7LTimQ0KhzSCNQtsgVgNjnqHH2HcvFU6YcKhf5idg&s",
-    "name2": "Bucks de Milwaukee",
-    "champ": "Basket-ball. NBA",
-    "heure": "22H00",
-    "date": "06/12/2026",
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_JEwsGg7Jk-4rRJJ1t9DV2v4UEoRFyFfPuKvjhcPuKg&s",
+    "name1": "Energia Ivanovo (Femmes)",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEIwL4t18IH8U8MRJW0rjCkTFedRTk1P6S_veYYfDsgg&s=10",
+    "name2": "Sparta K (Femmes)",
+    "champ": "Basket-ball. Russie. Première Ligue. Femmes",
+    "heure": "15H30",
+    "date": "07/11/2026",
+    "pro": "V2 ET TM (141.5)- NON"
+  },
+  {
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC_avBLoTDCzQzBsXYssgQT77OrnUDQbllON1k_JkykA&s",
+    "name1": "Dynamo Koursk (Femmes)",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWFpgm1Gl5piZ3X-iVaBhsOM619iDjpe2nb16uw-15og&s=10",
+    "name2": "UGMK (Femmes)",
+    "champ": "Basket-ball. Russie. Première Ligue. Femmes",
+    "heure": "16H00",
+    "date": "07/12/2026",
+    "pro": "V1 ET TM (145.5)- NON"
+  },
+  {
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwWhCJwVyDsItg2FhAv-dvlR0zQ1khqavyNqPIHZpDdw&s",
+    "name1": "Vladimir Lvitsy (Femmes)",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0KL9vUj9j2SE5VErtNTzHjbygfPJ_U6yMte75HHgNjA&s=10",
+    "name2": "Nadezhda Oreburg (Femmes)",
+    "champ": "Basket-ball. Russie. Première Ligue. Femmes",
+    "heure": "16H15",
+    "date": "07/12/2026",
     "pro": "V1 ET TM (227.5)- NON"
     },
   {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj13Cv4m82Yg1AGn84f01MDj2MFYsKpBAyuMqLFGDMhw&s=10",
-    "name1": "Cleveland",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl3C-3H-KxMmtsWbcsck9ewtx-bYDh1WO7sfB2O7su4w&s",
-    "name2": "Magic d'Orlando",
-      "champ": "Basket-ball. NBA",
-    "heure": "23H00",
-    "date": "06/12/2026",
-    "pro": "Total: (+208.5)"
-   },
-  {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3KKuTN1csuUbovlm0MfZ7EK_dYHYdVe0CL0Zu1yhJDA&s=10",
-    "name1": "Knicks de New york",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJBCH6kBcynFcQYysDK1FZXkugdRsqYMoFeWr9NfNTKQ&s=10",
-    "name2": "Wizard de Washington",
-    "champ": "Basket-ball. NBA",
-    "heure": "23H00",
-    "date": "06/12/2026",
-    "pro": "Equipe gagne: V1"
-},
-  {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUng7EdcHj0KRDftNhUn_9IUGCFpC1-xHN20gFHbwQbw&s",
-    "name1": "Oklahoma City Thunder",
-    "photo2": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/5d/Oklahoma_City_Thunder.svg/1280px-Oklahoma_City_Thunder.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
-    "name2": "Los Angeles Lakers",
+    "photo1": "https://thumb.wikimedia.org/wikipedia/fr/thumb/3/33/Pacers_de_l%27Indiana_2017.svg/langfr-250px-Pacers_de_l%27Indiana_2017.svg.png?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+    "name1": "Pacers de l'Indiana",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLBc9R2lziKvLaiwYO2AKThdtXDOEySo_5HWqTCbMwhw&s=10",
+    "name2": "Heat de Miami",
       "champ": "Basket-ball. NBA",
     "heure": "00H00",
-    "date": "07/12/2026",
-    "pro": "V1 ET TP (219.5)- NON"
+    "date": "08/12/2026",
+    "pro": "V1 ET TP (235.5)- NON"
    },
   {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfbRkhq0HAdtPn61FsQbh_jVt6SzhB2MbwXMq1nuPALQ&s=10",
-    "name1": "Denver Nuggets",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAs_XY8DYM2dVrXu4xMxIMypCfIzvw4rsIMbFi18vS1A&s",
-    "name2": "Kings de Sacramento",
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5ueGAF_Q4aOQRP8P7B2mUtSd_g0HbQxYu_H1YHP_LTw&s=10",
+    "name1": "Pelicans de La Nouvelle-Orléans",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYtTyo2kdtb0SuRLF7EjJfQaMvjlgXLM5WzyaCEjjoRA&s=10",
+    "name2": "Warriors de Golden State",
+    "champ": "Basket-ball. NBA",
+    "heure": "01H00",
+    "date": "08/12/2026",
+    "pro": "V1 ET TP (228.5)- NON", 
+},
+  {
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkpGhPCWa49svHlCRpO9gkgmW3LoAzanrIMiyzxeb75g&s=10",
+    "name1": "Bulls de Chicago",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTntNkWw9ghA8VSRkT8KtFI-nqdvZMsU4yyd_Dh2W_W5A&s=10",
+    "name2": "Brooklyn Nets",
       "champ": "Basket-ball. NBA",
-    "heure": "02H00",
-    "date": "07/12/2026",
-    "pro": "Equipe gagne: V1"
+    "heure": "01H00",
+    "date": "08/12/2026",
+    "pro": "V1 ET TP (228.5)- NON"
+  
   }
 ]
