@@ -1,92 +1,92 @@
 [
   {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHYOn_j9m36eJJqGykENtIFDfA9Vm1haZahoWQHVAyXQ&s=10",
-    "name1": "Niners Chemnitz",
-    "photo2": "https://scoutbasketball.com/img/teams/images/Sc-Rasta-Vechta_1721735179.png",
-    "name2": "SC Rasta Vechta",
-    "champ": "Basket-ball. Coupe d'Allemagne",
-    "heure": "14H00",
-    "date": "13/12/2026",
-    "pro": "V2 ET TP (179.5)- NO"
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNAz3rq3pjGqgTUAIUXWHqW_POEZHCBdR4fhxBB4UK4A&s=10",
+    "name1": "Pistons de Détroit",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVOBJsL3pXh3dPayEOpkVTPk6tkWZDYBA-M7ADLyXX6g&s=10",
+    "name2": "Brooklyn Nets",
+    "champ": "Basket-ball. NBA",
+    "heure": "15H00",
+    "date": "15/12/2026",
+    "pro": "Total: (+202.5)"
   },
   {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb8bCnffZFuS03OTx71NIAZi-RWRkm4-YXOqY_3XJfZA&s=10",
-    "name1": "Phoenix Hagen",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmBijJegDGahMgxIRNDCLGo_wXauK8NDb9B4bFJ16MVg&s=10",
-    "name2": "Alba Berlin",
-    "champ": "Basket-ball. Coupe d'Allemagne",
-    "heure": "17H00",
-    "date": "13/12/2026",
-    "pro": "Equipe gagne: V2"
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWwt4bFkaKVdcouuisCl8qOoPTzuM1sm8S7GSIRd6oOA&s=10",
+    "name1": "Magic d'Orlando",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC-XrXUd4HOYWLRoEMmLJkBs4AZ93n2NkP3oj8-eAF_g&s",
+    "name2": "76er de Philadelphie",
+    "champ": "Basket-ball. NBA",
+    "heure": "00H00",
+    "date": "15/12/2026",
+    "pro": "Total: (+200.5)"
   },
   {
-    "photo1": "https://www.proballers.com/media/team/1796.svg",
-    "name1": "VFL Kirchheim Knigts",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_riXGjvk7Tc-dae280j4oXg9z4CZ_9lgOwR6-Ff9qBA&s=10",
-    "name2": "Crailsheim Merlins",
-    "champ": "Basket-ball. Allemagne. Bundesliga 2",
-    "heure": "16H00",
-    "date": "13/11/2026",
-    "pro": "V1 ET TM (158.5)- NON"
-  },
-  {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTntNkWw9ghA8VSRkT8KtFI-nqdvZMsU4yyd_Dh2W_W5A&s=10",
-    "name1": "Brooklyns Nets",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE7dlUbQD9hVEq3avKp4stVEQXxZq92VdrSSkbv1oFEw&s",
-    "name2": "Celtics de Boston",
-    "champ": "Basket-ball. Allemagne. Pro B",
-    "heure": "20H00",
-    "date": "13/12/2026",
-    "pro": "Handicap: 2(1.5)"
-  },
-  {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1AKIDmg5jZ9lf9g_kCAJLAwHFnScfHlveEhgZHB5aQw&s=10",
-    "name1": "Oklahoma City Thunder",
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGlY4HMia0gJSOT7esspcm9kAdHUXHSd0Bkbz4ZfgoMg&s=10",
+    "name1": "Charlotte Hornets",
     "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjxGcE_4kTxyET3kBZihtj5Fwm_r2jU_fBKAud7MaiWw&s",
     "name2": "Raptors de Toronto",
-    "champ": "Basket-ball. Allemagne. Pro B",
-    "heure": "20H30",
-    "date": "13/12/2026",
-    "pro": "Total: (+219.5)"
-    },
-  {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdmZT7SSuOgUOvvxOGNs6snFPNB7CrtHhQORzWzOJ2tQ&s",
-    "name1": "Pacers de l'Indiana",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNAz3rq3pjGqgTUAIUXWHqW_POEZHCBdR4fhxBB4UK4A&s=10",
-    "name2": "Pistons de Détroit",
-      "champ": "Basket-ball. NBA",
-    "heure": "22H00",
-    "date": "13/12/2026",
-    "pro": "Equipe gagne: (+208.5)- NON"
-   },
-  {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkpGhPCWa49svHlCRpO9gkgmW3LoAzanrIMiyzxeb75g&s=10",
-    "name1": "Bulls de Chicago",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB6d6wipkiByxN7DmOiT-NNhmBWl7xL3ad3mJ7Q5KhEg&s=10",
-    "name2": "Rockets de Houston",
     "champ": "Basket-ball. NBA",
-    "heure": "23H00",
-    "date": "13/12/2026",
-    "pro": "Equipe gagne: V2"
-},
-  {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStlCJoMCMgPRsiSq5Rn5Nj3Z47xTJzWFtymcNHtR8NbA&s=10",
-    "name1": "San Antonio Spurs",
-    "photo2": "https://thumb.wikimedia.org/wikipedia/fr/thumb/7/77/Logo_Los_Angeles_Clippers_-_2024.svg/langfr-250px-Logo_Los_Angeles_Clippers_-_2024.svg.png?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
-    "name2": "Clippers de Los Angeles",
-    "champ": "Basket-ball. NBA",
-    "heure": "00H30",
-    "date": "14/12/2026",
-    "pro": "Handicap: 2(14.5)"
+    "heure": "00H00",
+    "date": "15/11/2026",
+    "pro": "Total: (+200.5)"
   },
   {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDTd8yU-VFozWEKxN4mRWEhhQL78efdXGyULpsOYXU5Q&s=10",
-    "name1": "Kings de Sacramento",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5ueGAF_Q4aOQRP8P7B2mUtSd_g0HbQxYu_H1YHP_LTw&s=10",
-    "name2": "Pelicans de La Nouvelle-Orléans",
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE7dlUbQD9hVEq3avKp4stVEQXxZq92VdrSSkbv1oFEw&s",
+    "name1": "Celtics de Boston",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTmapUQ_QjUYv8G_hLtmHshYVxB5ddaKD8s89ZRdCVJw&s",
+    "name2": "Wizards de Washington",
+    "champ": "Basket-ball. NBA",
+    "heure": "00H30",
+    "date": "15/12/2026",
+    "pro": "Equipe gagne: V1"
+  },
+  {
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmImJLHSVMBe483Vo87WZmsiCmM4S455z4gNEoIprDkw&s=10",
+    "name1": "Mavericks de Dallas",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfN64URO1yOaYU0EEIAHaF8kA_tCEhGpPd3mwLrKEdLg&s=10",
+    "name2": "Bucks de Milwaukee",
+    "champ": "Basket-ball. NBA",
+    "heure": "01H00",
+    "date": "15/12/2026",
+    "pro": "V1 ET TP (233.5)- NON"
+    },
+  {
+    "photo1": "https://thumb.wikimedia.org/wikipedia/fr/thumb/d/d1/Bulls_de_Chicago_logo.svg/langfr-250px-Bulls_de_Chicago_logo.svg.png?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+    "name1": "Bulls de Chicago",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5k2zgMSx4-Vb56C_E7milqTmJlwf4xMh3c7tXaglIZQ&s",
+    "name2": "Heat de Miami",
+      "champ": "Basket-ball. NBA",
+    "heure": "01H00",
+    "date": "15/12/2026",
+    "pro": "Equipe gagne: VZ"
+   },
+  {
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB6d6wipkiByxN7DmOiT-NNhmBWl7xL3ad3mJ7Q5KhEg&s=10",
+    "name1": "Rockets de Houston",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3KKuTN1csuUbovlm0MfZ7EK_dYHYdVe0CL0Zu1yhJDA&s=10",
+    "name2": "Knicks de New York",
+    "champ": "Basket-ball. NBA",
+    "heure": "01H30",
+    "date": "15/12/2026",
+    "pro": "Total: (+202.5)"
+},
+  {
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiunusDxLXLY3SUiTc4TjZJoE_IErEFaCfgMLNlLH0kg&s",
+    "name1": "Suns de Phoenix",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcxzl_mPACM2lVVaRbfgVegtQhyylpEdDZE50YGKIkYA&s=10",
+    "name2": "Atlanta Hawks",
     "champ": "Basket-ball. NBA",
     "heure": "02H00",
-    "date": "14/12/2026",
-    "pro": "Total: (+221.5)"
+    "date": "15/12/2026",
+    "pro": "Handicap: 2(12.5)"
+  },
+  {
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR53rhUuLWPPqlsgv-8zLPLWrE9_Mizx7MVciNfJvHSbA&s=10",
+    "name1": "Jazz de l'Utah",
+    "photo2": "https://upload.wikimedia.org/wikipedia/fr/8/82/Timberwolves_du_Minnesota_logo_2026.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=original",
+    "name2": "Timberwolves du Minnesota",
+    "champ": "Basket-ball. NBA",
+    "heure": "02H00",
+    "date": "15/12/2026",
+    "pro": "Handicap: 2(4.5)"
   }
 ]
