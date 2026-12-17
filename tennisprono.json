@@ -1,92 +1,63 @@
 [
   {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIIYLtwguYlSSw9LuNItrBKOoMFqbqJInYWIG-VYsZrw&s",
-    "name1": "Esenler Erokpor",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9qVNMvOmw4KgiJ0geGMYRUEF9FQGZqBtGO9PTDFgG8A&s=10",
-    "name2": "Kolossos",
-    "champ": "Basket-ball. Coupe d'Europe FIBA",
-    "heure": "16H00",
-    "date": "16/12/2026",
+    "photo1": "https://thumb.wikimedia.org/wikipedia/fr/thumb/b/bf/Logo_ASVEL_Lyon_Villeurbanne_-_2018.svg/960px-Logo_ASVEL_Lyon_Villeurbanne_-_2018.svg.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "name1": "ASVEL Lyon-Villeurbanne",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv1-cuVXvylmJACEOLo3eHSIh9fbEJTljxtx0B3peU-A&s=10",
+    "name2": "Dubai",
+    "champ": "Basket-ball. Euroligue",
+    "heure": "19H00",
+    "date": "17/12/2026",
+    "pro": "V1 ET TP (172.5) - NON"
+  },
+  {
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTldkuNxIg5P7uhkTAPQHC_prQwq_-T9slAm2ionVB1Cw&s",
+    "name1": "Fenerbahce",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxZLZQc7gaA3bVVu7W_GWzA96hpPLoCNdDDskOK30hKg&s=10",
+    "name2": "Maccabi Tel Aviv",
+    "champ": "Basket-ball. Euroligue",
+    "heure": "19H00",
+    "date": "17/12/2026",
     "pro": "Equipe gagne: V1"
   },
   {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5PRnAEsFc0belsHIHFibEPydaUVtWBB7akGA0Z65YJsvDcgcKUTFCvlo&s=10",
-    "name1": "Kerfez",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3-kQH84VZ84RJ4wW5sPAeO15zzaVbIBIFO8_gGd8D1w&s=10",
-    "name2": "Valmiera Glass ViA",
-    "champ": "Basket-ball. Coupe d'Europe FIBA",
-    "heure": "16H30",
-    "date": "16/12/2026",
-    "pro": "Handicap: 2(17.5)"
-  },
-  {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4-WnSeH0AZTD-BW306mMZQwe6i_7_g32wRiJNwT_9Qg&s",
-    "name1": "AEK Lamaca",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_M6aOX-3kSOWa9jA9flkqF7Oq75NBOeWsMkfX36j8fA&s=10",
-    "name2": "MZT Skopje",
-    "champ": "Basket-ball. Coupe d'Europe FIBA",
-    "heure": "17H00",
-    "date": "16/11/2026",
-    "pro": "Equipe gagne: V1"
-  },
-  {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPA1gYdVoNaZCpHkS5BMHv_K674QS1OreisTbPnb27fw&s=10",
-    "name1": "Bakken Bears",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_2_RxkmsxLsREI_Sil4brIoGfJBTK1a5_VdZLhV2VwA&s=10",
-    "name2": "HBK Prievidza",
-    "champ": "Basket-ball. Coupe d'Europe FIBA",
-    "heure": "17H00",
-    "date": "16/12/2026",
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcdGRbk_ZfxXNiIXdJjiJ5g-oqFiDe429g7zU2VDd__A&s=10",
+    "name1": "Real Madrid Baloncesto",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKBKYStvWjKr1x_pFRgU9I4hMeP4ACZHJDhe2KYWxqew&s=10",
+    "name2": "Valencia",
+    "champ": "Basket-ball. Euroligue",
+    "heure": "19H45",
+    "date": "17/11/2026",
     "pro": "1X"
   },
   {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1gNtpwCQXPV32wR5N_mQ077-61WlE3zKGhEOfxDjoFQ&s=10",
-    "name1": "Keranos",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFLcyw13Cd8HgXxyyRoaaEXkIodXoe51Qf5ZicT8uTsg&s=10",
-    "name2": "BC Vienna",
-    "champ": "Basket-ball. Coupe d'Europe FIBA",
-    "heure": "17H00",
-    "date": "16/12/2026",
-    "pro": "Equipe gagne: V1"
-    },
-  {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROrPCf8fBglmzPrkPNNS1Xusoz-OjSP2MEZPqrdq3e7Q&s=10",
-    "name1": "CSM Oradea",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSDlkuXbKuP2EBWrSy2G4wV6pDrve_r5AlZYOCuvEqSa40qci1dHJF8nM&s=10",
-    "name2": "Nefchi IK",
-      "champ": "Basket-ball. Coupe d'Europe FIBA",
-    "heure": "17H00",
-    "date": "16/12/2026",
-    "pro": "Handicap: 1(-16.5)"
-   },
-  {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXgCWMnVQhjPkDWUECIegiLcmEU9P_hBSRuAg88zNeeA&s=10",
-    "name1": "Besiktas",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3InFZhx9HHc6Zl76YYq4Ntr_WGVaRSAyzqkNxVwLsPA&s=10",
-    "name2": "Olimpia Milano",
-    "champ": "Basket-ball. Euroligue",
-    "heure": "17H00",
-    "date": "16/12/2026",
-    "pro": "V1 ET TM (169.5) - NON"
-},
-  {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSABqRfxuEh6VEr-8Fgjm8LwSWjU6PxKbqjCN1LPQV2ow&s=10",
-    "name1": "Panathinaikos",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT79vS6XAXHf0ILSPGWYJBdkS6pJbjAGkVVGe1HUkFjWA&s",
-    "name2": "Crvena Zvezda",
-    "champ": "Basket-ball. Euroligue",
-    "heure": "19H15",
-    "date": "16/12/2026",
-    "pro": "Equipe gagne: V1"
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTshDTARjI8UXT4NTlI9_4DBg1K4e_vQedWhxKrlNge8A&s=10",
+    "name1": "JSF Naterre",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-jdsr3zcUXqfZnrchHys6JG6rgSNuElbZAHhD1_CPiA&s",
+    "name2": "Le Mans Sarthe",
+    "champ": "Basket-ball. Championnat de France",
+    "heure": "19H00",
+    "date": "17/12/2026",
+    "pro": "V1 ET TM (175.5) - NON"
   },
   {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbtyrY_whblgjPefQtHG_-_4ojJQqZGcoYrJ-b2RZlwQ&s=10",
-    "name1": "Saski Baskonia",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_3Vlj6Rb--5eZBIxWujun7z2qS9FtfqayJDInYaWzeQ&s=10",
-    "name2": "Barcelone",
-    "champ": "Basket-ball. Ligue des Champions FIBA",
-    "heure": "19H30",
-    "date": "16/12/2026",
-    "pro": "V2 ET TM (173.5) - NON"
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCbMbxSxOdsxvlED6paMBnAEvNOb2YWrgfsgqK7Hs4AQ&s=10",
+    "name1": "76 ers de Philadelphie",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmImJLHSVMBe483Vo87WZmsiCmM4S455z4gNEoIprDkw&s=10",
+    "name2": "Mavericks de Dallas",
+    "champ": "Basket-ball. NBA",
+    "heure": "00H00",
+    "date": "18/12/2026",
+    "pro": "Handicap: 2(15.5)"
+    },
+  {
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIBvhCNXFi-6KX3LRMWi-665fqn6WnhZWwun4zHkRWXQ&s",
+    "name1": "Denver Nuggets",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcxzl_mPACM2lVVaRbfgVegtQhyylpEdDZE50YGKIkYA&s=10",
+    "name2": "Atlanta Hawks",
+      "champ": "Basket-ball. NBA",
+    "heure": "02H00",
+    "date": "18/12/2026",
+    "pro": "Handicap: 2(14.5)"
+  
   }
 ]
