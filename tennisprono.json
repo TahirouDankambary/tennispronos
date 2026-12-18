@@ -1,92 +1,92 @@
 [
   {
-    "photo1": "https://thumb.wikimedia.org/wikipedia/fr/thumb/b/bf/Logo_ASVEL_Lyon_Villeurbanne_-_2018.svg/960px-Logo_ASVEL_Lyon_Villeurbanne_-_2018.svg.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
-    "name1": "ASVEL Lyon-Villeurbanne",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv1-cuVXvylmJACEOLo3eHSIh9fbEJTljxtx0B3peU-A&s=10",
-    "name2": "Dubai",
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHegG6uE-3Mnvs1An8HAlkfxZ1gIBBOakK_pK5-ETMBQ&s=10",
+    "name1": "Anadolu Efes",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtSTjnJQcEn2S7EHw_Q_vM8Zdtm2wiczgHDp3OlhpvzA&s=10",
+    "name2": "Olimpia Milano",
     "champ": "Basket-ball. Euroligue",
-    "heure": "19H00",
-    "date": "17/12/2026",
-    "pro": "V1 ET TP (172.5) - NON"
+    "heure": "17H30",
+    "date": "18/12/2026",
+    "pro": "V1 ET TP (168.5) - NON"
   },
   {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTldkuNxIg5P7uhkTAPQHC_prQwq_-T9slAm2ionVB1Cw&s",
-    "name1": "Fenerbahce",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxZLZQc7gaA3bVVu7W_GWzA96hpPLoCNdDDskOK30hKg&s=10",
-    "name2": "Maccabi Tel Aviv",
+    "photo1": "https://thumb.wikimedia.org/wikipedia/fr/thumb/3/31/Logo_Olympiacos_Basketball_-_2009.svg/langfr-250px-Logo_Olympiacos_Basketball_-_2009.svg.png?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+    "name1": "Olympiakos Le Piréé",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuHwMLnZ_suFgh09aorls2Tg_1SY_hyq87Vtf86ab__g&s",
+    "name2": "KK Partizan",
     "champ": "Basket-ball. Euroligue",
-    "heure": "19H00",
-    "date": "17/12/2026",
+    "heure": "18H30",
+    "date": "18/12/2026",
     "pro": "Equipe gagne: V1"
   },
   {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcdGRbk_ZfxXNiIXdJjiJ5g-oqFiDe429g7zU2VDd__A&s=10",
-    "name1": "Real Madrid Baloncesto",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKBKYStvWjKr1x_pFRgU9I4hMeP4ACZHJDhe2KYWxqew&s=10",
-    "name2": "Valencia",
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9Q8dyqKVbSVykK3yLpOkyNaBpSCkaHXCJ6Y-7rGIc2Q&s=10",
+    "name1": "Bayern Munich",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMSXd__4lXMYREGJjZUxMSK4CHU2eG5UJBXtoWnpuAQQ&s=10",
+    "name2": "Panathinaikos",
     "champ": "Basket-ball. Euroligue",
-    "heure": "19H45",
-    "date": "17/11/2026",
-    "pro": "1X"
+    "heure": "19H00",
+    "date": "18/11/2026",
+    "pro": "V1 ET TP (162.5) - NON"
   },
   {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTshDTARjI8UXT4NTlI9_4DBg1K4e_vQedWhxKrlNge8A&s=10",
-    "name1": "JSF Naterre",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-jdsr3zcUXqfZnrchHys6JG6rgSNuElbZAHhD1_CPiA&s",
-    "name2": "Le Mans Sarthe",
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbtyrY_whblgjPefQtHG_-_4ojJQqZGcoYrJ-b2RZlwQ&s=10",
+    "name1": "Saski Baskonia",
+    "photo2": "https://upload.wikimedia.org/wikipedia/fr/archive/4/41/20240917070337%21Logo_Paris_Basketball_-_2024.svg",
+    "name2": "Paris",
+    "champ": "Basket-ball. Euroligue",
+    "heure": "19H30",
+    "date": "18/12/2026",
+    "pro": "V1 ET TP (176.5) - NON"
+  },
+  {
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTys1SmPg-Dg37VdQUzK84MWE5rd3aqwgFdyqx77Oz9Mg&s",
+    "name1": "Crvena Zvezda",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9M8zhpSgZGjtJWJM6OKaUpQlu2N1kklOhLSYNzItcrQ&s=10",
+    "name2": "Besiktas",
+    "champ": "Basket-ball. Euroligue",
+    "heure": "19H30",
+    "date": "18/12/2026",
+    "pro": "Equipe gagne: V1"
+    },
+  {
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_3Vlj6Rb--5eZBIxWujun7z2qS9FtfqayJDInYaWzeQ&s=10",
+    "name1": "Barcelone",
+    "photo2": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Virtus_Bologna_logo.svg?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=original",
+    "name2": "Virtus Granarolo Bologna",
+      "champ": "Basket-ball. Euroligue",
+    "heure": "19H45",
+    "date": "18/12/2026",
+    "pro": "V1 ET TP (181.5) - NON"
+  },
+  {
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9_ig68ipUb0hykr0LVV_t0UxbysOvs1lGr62P_jGaJQ&s",
+    "name1": "Trabzonspor",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4q50fwATOiGR21x4MBJDmFxS9TwesDLFJfsqtwlH2Qg&s=10",
+    "name2": "Galatasaray",
+    "champ": "Basket-ball. Turquie. Superligue",
+    "heure": "16H00",
+    "date": "18/12/2026",
+    "pro": "V1 ET TP (152.5) - NON"
+  },
+  {
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR6-6wTdFK7qixoZN4wpGOtDrZYvRTqabjBBEp_jZAQw&s=10",
+    "name1": "Chorale Roanne",
+    "photo2": "https://thumb.wikimedia.org/wikipedia/fr/thumb/3/3b/SLUC_Nancy_%28logo%29.svg/1280px-SLUC_Nancy_%28logo%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "name2": "SLUC Nancy",
     "champ": "Basket-ball. Championnat de France",
     "heure": "19H00",
-    "date": "17/12/2026",
-    "pro": "V1 ET TM (175.5) - NON"
-  },
-  {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCbMbxSxOdsxvlED6paMBnAEvNOb2YWrgfsgqK7Hs4AQ&s=10",
-    "name1": "76 ers de Philadelphie",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmImJLHSVMBe483Vo87WZmsiCmM4S455z4gNEoIprDkw&s=10",
-    "name2": "Mavericks de Dallas",
-    "champ": "Basket-ball. NBA",
-    "heure": "00H00",
     "date": "18/12/2026",
-    "pro": "Handicap: 2(15.5)"
+    "pro": "1X"
     },
   {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIBvhCNXFi-6KX3LRMWi-665fqn6WnhZWwun4zHkRWXQ&s",
-    "name1": "Denver Nuggets",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcxzl_mPACM2lVVaRbfgVegtQhyylpEdDZE50YGKIkYA&s=10",
-    "name2": "Atlanta Hawks",
-      "champ": "Basket-ball. NBA",
-    "heure": "02H00",
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjhhIMSPc_v1BQF2MdEMjutU-qJgFGJqOSqaIhWp4SUQ&s=10",
+    "name1": "Hamburg Towers",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9Ysmu2CsMOHmuronGqFSakAn5AGu25mz5dCIZCmJgSQ&s",
+    "name2": "MHP Riesen Ludwigsburg",
+    "champ": "Basket-ball. Championnat d'Allemagne",
+    "heure": "19H00",
     "date": "18/12/2026",
-    "pro": "Handicap: 2(14.5)"
-  },
-  {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCqUNsjJdU8HYt8qyUgisfQIsQWDowGBz7U07B18XsVQ&s=10",
-    "name1": "Villa Miltre de Bahia Blanca",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkwwcLOAGl1sDqlhxnm7be3dcf2MR7YlmpHyGb8ty3QQ&s=10",
-    "name2": "Regats San Nicolas",
-    "champ": "Basket-ball. Argentine. 2ème division",
-    "heure": "00H00",
-    "date": "18/12/2026",
-    "pro": "Equipe gagne: V1"
-  },
-  {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-fYaExAN788G_fa2mHYig8Yr_giE3wcTcqk0_krbQlg&s=10",
-    "name1": "Club Pico Foot Ball",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLPY6hnZZ6pUYxQsPnRcEbPvOa8-cQlgAGUU32g5ny4A&s=10",
-    "name2": "Central Entreriano",
-    "champ": "Basket-ball. Argentine. 2ème division",
-    "heure": "00H30",
-    "date": "18/12/2026",
-    "pro": "Equipe gagne: V1"
-    },
-  {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfV1rwHviBpSrS28Qcx5ITGJyGr-utc3lxjqmM2A7Kpg&s=10",
-    "name1": "Independiente SDE",
-    "photo2": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Club_sanisidro_de_sanfrancisco_logo.png?utm_source=it.wikipedia.org&utm_campaign=index&utm_content=original",
-    "name2": "CA San Isidro",
-    "champ": "Basket-ball. Argentine. 2ème division",
-    "heure": "01H00",
-    "date": "18/12/2026",
-    "pro": "Total: (+152.5)"
+    "pro": "V2 ET TM (172.5) - NON"
   }
 ]
